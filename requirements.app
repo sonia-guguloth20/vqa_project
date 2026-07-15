@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+fastapi
+uvicorn
+pillow
+gradio
+requests
+python-multipart
